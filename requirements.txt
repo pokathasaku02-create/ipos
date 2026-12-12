@@ -1,0 +1,10 @@
+fastapi==0.162.0
+uvicorn==0.54.0
+SQLAlchemy==2.0.57
+PyMySQL[rsa]==1.2.3
+pydantic-settings==2.16.2
+pwdlib[argon2]==0.3.1
+PyJWT==2.15.1
+
+# HTTP test client required by the installed Starlette version.
+httpx2==2.16.0

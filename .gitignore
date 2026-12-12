@@ -1,0 +1,50 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local development artifacts
+*.log
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Python test and tooling caches
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and database exports
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.sql.gz
+
+# Historical backups and pre-change snapshots
+*.bak
+*.backup
+*.before-*
+*.pre_*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Named historical source backups
+*-backup
+*-backup.*
+*.login-backup
+*.role-routing-backup
